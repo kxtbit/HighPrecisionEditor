@@ -145,8 +145,8 @@ class $modify(PrecisionGameObject, GameObject) {
 		bool hasRecordedPosition = false;
 		CCPoint recordedPosition;
 	};
-	gd::string getSaveString(GJBaseGameLayer* layer) override {
-		gd::string save = GameObject::getSaveString(layer);
+	std::string getSaveString(GJBaseGameLayer* layer) override {
+		std::string save = GameObject::getSaveString(layer);
 		return patchSaveString(save, this, [](CCObject* rawSelf, const int key, std::string orig) {
 			auto self = (PrecisionGameObject*) rawSelf;
 			switch (key) {
@@ -181,8 +181,8 @@ class $modify(PrecisionGameObject, GameObject) {
 };
 #include <Geode/modify/EffectGameObject.hpp>
 class $modify(PrecisionEffectObject, EffectGameObject) {
-	gd::string getSaveString(GJBaseGameLayer* layer) override {
-		gd::string save = EffectGameObject::getSaveString(layer);
+	std::string getSaveString(GJBaseGameLayer* layer) override {
+		std::string save = EffectGameObject::getSaveString(layer);
 		if (!precisionParams) return save;
 
 		return patchSaveString(save, this, [](CCObject* rawSelf, const int key, std::string orig) {
@@ -266,8 +266,8 @@ class $modify(PrecisionEffectObject, EffectGameObject) {
 };
 #include <Geode/modify/TransformTriggerGameObject.hpp>
 class $modify(PrecisionTransformTrigger, TransformTriggerGameObject) {
-	gd::string getSaveString(GJBaseGameLayer* layer) override {
-		gd::string save = TransformTriggerGameObject::getSaveString(layer);
+	std::string getSaveString(GJBaseGameLayer* layer) override {
+		std::string save = TransformTriggerGameObject::getSaveString(layer);
 		if (!precisionParams) return save;
 
 		return patchSaveString(save, this, [](CCObject* rawSelf, const int key, std::string orig) {
@@ -287,8 +287,8 @@ class $modify(PrecisionTransformTrigger, TransformTriggerGameObject) {
 };
 #include <Geode/modify/KeyframeAnimTriggerObject.hpp>
 class $modify(PrecisionKeyframeAnimTrigger, KeyframeAnimTriggerObject) {
-	gd::string getSaveString(GJBaseGameLayer* layer) override {
-		gd::string save = KeyframeAnimTriggerObject::getSaveString(layer);
+	std::string getSaveString(GJBaseGameLayer* layer) override {
+		std::string save = KeyframeAnimTriggerObject::getSaveString(layer);
 		if (!precisionParams) return save;
 
 		return patchSaveString(save, this, [](CCObject* rawSelf, const int key, std::string orig) {
@@ -315,8 +315,8 @@ class $modify(PrecisionKeyframeAnimTrigger, KeyframeAnimTriggerObject) {
 };
 #include <Geode/modify/KeyframeGameObject.hpp>
 class $modify(PrecisionKeyframeGameObject, KeyframeGameObject) {
-	gd::string getSaveString(GJBaseGameLayer* layer) override {
-		gd::string save = KeyframeGameObject::getSaveString(layer);
+	std::string getSaveString(GJBaseGameLayer* layer) override {
+		std::string save = KeyframeGameObject::getSaveString(layer);
 		if (!precisionParams) return save;
 
 		return patchSaveString(save, this, [](CCObject* rawSelf, const int key, std::string orig) {
@@ -333,8 +333,8 @@ class $modify(PrecisionKeyframeGameObject, KeyframeGameObject) {
 };
 #include <Geode/modify/GradientTriggerObject.hpp>
 class $modify(PrecisionGradientTrigger, GradientTriggerObject) {
-	gd::string getSaveString(GJBaseGameLayer* layer) override {
-		gd::string save = GradientTriggerObject::getSaveString(layer);
+	std::string getSaveString(GJBaseGameLayer* layer) override {
+		std::string save = GradientTriggerObject::getSaveString(layer);
 		if (!precisionParams) return save;
 
 		return patchSaveString(save, this, [](CCObject* rawSelf, const int key, std::string orig) {
@@ -351,8 +351,8 @@ class $modify(PrecisionGradientTrigger, GradientTriggerObject) {
 };
 #include <Geode/modify/CameraTriggerGameObject.hpp>
 class $modify(PrecisionCameraTrigger, CameraTriggerGameObject) {
-	gd::string getSaveString(GJBaseGameLayer* layer) override {
-		gd::string save = CameraTriggerGameObject::getSaveString(layer);
+	std::string getSaveString(GJBaseGameLayer* layer) override {
+		std::string save = CameraTriggerGameObject::getSaveString(layer);
 		if (!precisionParams) return save;
 
 		return patchSaveString(save, this, [](CCObject* rawSelf, const int key, std::string orig) {
@@ -371,8 +371,8 @@ class $modify(PrecisionCameraTrigger, CameraTriggerGameObject) {
 };
 #include <Geode/modify/ItemTriggerGameObject.hpp>
 class $modify(PrecisionItemTrigger, ItemTriggerGameObject) {
-	gd::string getSaveString(GJBaseGameLayer* layer) override {
-		gd::string save = ItemTriggerGameObject::getSaveString(layer);
+	std::string getSaveString(GJBaseGameLayer* layer) override {
+		std::string save = ItemTriggerGameObject::getSaveString(layer);
 		if (!precisionParams) return save;
 
 		return patchSaveString(save, this, [](CCObject* rawSelf, const int key, std::string orig) {
@@ -393,8 +393,8 @@ class $modify(PrecisionItemTrigger, ItemTriggerGameObject) {
 };
 #include <Geode/modify/SFXTriggerGameObject.hpp>
 class $modify(PrecisionSFXTrigger, SFXTriggerGameObject) {
-	gd::string getSaveString(GJBaseGameLayer* layer) override {
-		gd::string save = SFXTriggerGameObject::getSaveString(layer);
+	std::string getSaveString(GJBaseGameLayer* layer) override {
+		std::string save = SFXTriggerGameObject::getSaveString(layer);
 		if (!precisionParams) return save;
 
 		return patchSaveString(save, this, [](CCObject* rawSelf, const int key, std::string orig) {
@@ -421,8 +421,8 @@ class $modify(PrecisionSFXTrigger, SFXTriggerGameObject) {
 };
 #include <Geode/modify/TimerTriggerGameObject.hpp>
 class $modify(PrecisionTimerTrigger, TimerTriggerGameObject) {
-	gd::string getSaveString(GJBaseGameLayer* layer) override {
-		gd::string save = TimerTriggerGameObject::getSaveString(layer);
+	std::string getSaveString(GJBaseGameLayer* layer) override {
+		std::string save = TimerTriggerGameObject::getSaveString(layer);
 		if (!precisionParams) return save;
 
 		return patchSaveString(save, this, [](CCObject* rawSelf, const int key, std::string orig) {
@@ -443,8 +443,8 @@ class $modify(PrecisionTimerTrigger, TimerTriggerGameObject) {
 };
 #include <Geode/modify/SpawnTriggerGameObject.hpp>
 class $modify(PrecisionSpawnTrigger, SpawnTriggerGameObject) {
-	gd::string getSaveString(GJBaseGameLayer* layer) override {
-		gd::string save = SpawnTriggerGameObject::getSaveString(layer);
+	std::string getSaveString(GJBaseGameLayer* layer) override {
+		std::string save = SpawnTriggerGameObject::getSaveString(layer);
 		if (!precisionParams) return save;
 
 		return patchSaveString(save, this, [](CCObject* rawSelf, const int key, std::string orig) {
@@ -463,8 +463,8 @@ class $modify(PrecisionSpawnTrigger, SpawnTriggerGameObject) {
 };
 #include <Geode/modify/SequenceTriggerGameObject.hpp>
 class $modify(PrecisionSequenceTrigger, SequenceTriggerGameObject) {
-	gd::string getSaveString(GJBaseGameLayer* layer) override {
-		gd::string save = SequenceTriggerGameObject::getSaveString(layer);
+	std::string getSaveString(GJBaseGameLayer* layer) override {
+		std::string save = SequenceTriggerGameObject::getSaveString(layer);
 		if (!precisionParams) return save;
 
 		return patchSaveString(save, this, [](CCObject* rawSelf, const int key, std::string orig) {
@@ -483,8 +483,8 @@ class $modify(PrecisionSequenceTrigger, SequenceTriggerGameObject) {
 };
 #include <Geode/modify/SpawnParticleGameObject.hpp>
 class $modify(PrecisionSpawnParticle, SpawnParticleGameObject) {
-	gd::string getSaveString(GJBaseGameLayer* layer) override {
-		gd::string save = SpawnParticleGameObject::getSaveString(layer);
+	std::string getSaveString(GJBaseGameLayer* layer) override {
+		std::string save = SpawnParticleGameObject::getSaveString(layer);
 		if (!precisionParams) return save;
 
 		return patchSaveString(save, this, [](CCObject* rawSelf, const int key, std::string orig) {
@@ -503,8 +503,8 @@ class $modify(PrecisionSpawnParticle, SpawnParticleGameObject) {
 };
 #include <Geode/modify/RotateGameplayGameObject.hpp>
 class $modify(PrecisionRotateGameplay, RotateGameplayGameObject) {
-	gd::string getSaveString(GJBaseGameLayer* layer) override {
-		gd::string save = RotateGameplayGameObject::getSaveString(layer);
+	std::string getSaveString(GJBaseGameLayer* layer) override {
+		std::string save = RotateGameplayGameObject::getSaveString(layer);
 		if (!precisionParams) return save;
 
 		return patchSaveString(save, this, [](CCObject* rawSelf, const int key, std::string orig) {
@@ -523,8 +523,8 @@ class $modify(PrecisionRotateGameplay, RotateGameplayGameObject) {
 };
 #include <Geode/modify/GameOptionsTrigger.hpp>
 class $modify(PrecisionGameOptions, GameOptionsTrigger) {
-	gd::string getSaveString(GJBaseGameLayer* layer) override {
-		gd::string save = GameOptionsTrigger::getSaveString(layer);
+	std::string getSaveString(GJBaseGameLayer* layer) override {
+		std::string save = GameOptionsTrigger::getSaveString(layer);
 		if (!precisionParams) return save;
 
 		return patchSaveString(save, this, [](CCObject* rawSelf, const int key, std::string orig) {
@@ -541,8 +541,8 @@ class $modify(PrecisionGameOptions, GameOptionsTrigger) {
 };
 #include <Geode/modify/TeleportPortalObject.hpp>
 class $modify(PrecisionTeleportPortal, TeleportPortalObject) {
-	gd::string getSaveString(GJBaseGameLayer* layer) override {
-		gd::string save = TeleportPortalObject::getSaveString(layer);
+	std::string getSaveString(GJBaseGameLayer* layer) override {
+		std::string save = TeleportPortalObject::getSaveString(layer);
 		if (!precisionParams) return save;
 
 		return patchSaveString(save, this, [](CCObject* rawSelf, const int key, std::string orig) {
@@ -563,8 +563,8 @@ class $modify(PrecisionTeleportPortal, TeleportPortalObject) {
 };
 #include <Geode/modify/ShaderGameObject.hpp>
 class $modify(PrecisionShaderGameObject, ShaderGameObject) {
-	gd::string getSaveString(GJBaseGameLayer* layer) override {
-		gd::string save = ShaderGameObject::getSaveString(layer);
+	std::string getSaveString(GJBaseGameLayer* layer) override {
+		std::string save = ShaderGameObject::getSaveString(layer);
 		if (!precisionParams) return save;
 
 		return patchSaveString(save, this, [](CCObject* rawSelf, const int key, std::string orig) {
@@ -605,8 +605,8 @@ class $modify(PrecisionShaderGameObject, ShaderGameObject) {
 };
 #include <Geode/modify/ForceBlockGameObject.hpp>
 class $modify(PrecisionForceBlock, ForceBlockGameObject) {
-	gd::string getSaveString(GJBaseGameLayer* layer) override {
-		gd::string save = ForceBlockGameObject::getSaveString(layer);
+	std::string getSaveString(GJBaseGameLayer* layer) override {
+		std::string save = ForceBlockGameObject::getSaveString(layer);
 		if (!precisionParams) return save;
 
 		return patchSaveString(save, this, [](CCObject* rawSelf, const int key, std::string orig) {
@@ -627,8 +627,8 @@ class $modify(PrecisionForceBlock, ForceBlockGameObject) {
 };
 #include <Geode/modify/EnterEffectObject.hpp>
 class $modify(PrecisionEnterEffect, EnterEffectObject) {
-	gd::string getSaveString(GJBaseGameLayer* layer) override {
-		gd::string save = EnterEffectObject::getSaveString(layer);
+	std::string getSaveString(GJBaseGameLayer* layer) override {
+		std::string save = EnterEffectObject::getSaveString(layer);
 		if (!precisionParams) return save;
 
 		return patchSaveString(save, this, [](CCObject* rawSelf, const int key, std::string orig) {
@@ -746,7 +746,7 @@ class $modify(PrecisionTriggerPopup, SetupTriggerPopup) {
 	}
 
 	CCArray* createValueControlAdvanced(int property,
-										gd::string label, // NOLINT(*-unnecessary-value-param)
+										std::string label, // NOLINT(*-unnecessary-value-param)
 										cocos2d::CCPoint position, // NOLINT(*-unnecessary-value-param)
 										float scale,
 										bool noSlider,
@@ -998,7 +998,7 @@ class $modify(PrecisionSetupCameraOffset, SetupCameraOffsetTrigger) {
 	}
 };
 //side note: this game's code has horrible naming schemes
-#include <Geode/modify/GJFollowCommandLayer.hpp>
+/*#include <Geode/modify/GJFollowCommandLayer.hpp>
 class $modify(PrecisionFollowCommandLayer, GJFollowCommandLayer) {
 	static void onModify(auto& self) {
 		if (!self.setHookPriorityPost("GJFollowCommandLayer::textChanged", Priority::Late)) {
@@ -1074,7 +1074,7 @@ class $modify(PrecisionFollowCommandLayer, GJFollowCommandLayer) {
 		if (slider != nullptr)
 			slider->setValue(sliderValue);
 	}
-};
+};*/
 #include <Geode/modify/ColorSelectPopup.hpp>
 class $modify(PrecisionColorSelect, ColorSelectPopup) {
 	static void onModify(auto& self) {
@@ -1158,7 +1158,7 @@ class $modify(PrecisionColorSelect, ColorSelectPopup) {
 	void updateOpacityLabel() {
 		if (!precisionParams && !sliderInputs) return ColorSelectPopup::updateOpacityLabel();
 
-		if (m_opacityLabel == nullptr || m_fields->opacityField == nullptr || m_fields->opacityField->getInputNode() == nullptr) return;
+		if (m_opacityLabel == nullptr || m_fields->opacityField == nullptr) return;
 		if (!sliderInputs) {
 			m_opacityLabel->setString(fmt::format("Opacity: {}", m_opacity).c_str());
 			return;
@@ -1171,7 +1171,7 @@ class $modify(PrecisionColorSelect, ColorSelectPopup) {
 		ColorSelectPopup::onDefault(sender);
 
 		if ((!precisionParams && !sliderInputs) || !m_gameObject) return;
-		if (m_opacityLabel == nullptr || m_fields->opacityField == nullptr || m_fields->opacityField->getInputNode() == nullptr) return;
+		if (m_opacityLabel == nullptr || m_fields->opacityField == nullptr) return;
 
 		if (!sliderInputs) {
 			m_opacityLabel->setString(fmt::format("Opacity: {}", m_opacity).c_str());
@@ -1184,7 +1184,7 @@ class $modify(PrecisionColorSelect, ColorSelectPopup) {
 		ColorSelectPopup::sliderChanged(sender);
 
 		if ((!precisionParams && !sliderInputs) || sender->getTag() != 2) return;
-		if (m_opacityLabel == nullptr || m_fields->opacityField == nullptr || m_fields->opacityField->getInputNode() == nullptr) return;
+		if (m_opacityLabel == nullptr || m_fields->opacityField == nullptr) return;
 
 		if (!sliderInputs) {
 			m_opacityLabel->setString(fmt::format("Opacity: {}", m_opacity).c_str());
@@ -1328,7 +1328,7 @@ class $modify(PrecisionOpacityPopup, SetupOpacityPopup) {
 	}
 	void updateOpacityLabel() {
 		if (!precisionParams && !sliderInputs) return SetupOpacityPopup::updateOpacityLabel();
-		if (m_opacityLabel == nullptr || m_fields->opacityField == nullptr || m_fields->opacityField->getInputNode() == nullptr) return;
+		if (m_opacityLabel == nullptr || m_fields->opacityField == nullptr) return;
 
 		if (!sliderInputs) {
 			m_opacityLabel->setString(fmt::format("Opacity: {}", m_opacity).c_str());
@@ -1348,7 +1348,7 @@ class $modify(PrecisionOpacityPopup, SetupOpacityPopup) {
 			m_opacityLabel->setString(fmt::format("Opacity: {}", m_opacity).c_str());
 			return;
 		}
-		if (m_fields->opacityField == nullptr || m_fields->opacityField->getInputNode() == nullptr) return;
+		if (m_fields->opacityField == nullptr) return;
 		m_fields->opacityField->setString(precisionParams ? fmt::format("{}", m_opacity) : fmt::format("{:.2f}", m_opacity));
 	}
 	#endif
@@ -1362,7 +1362,11 @@ class $modify(PrecisionOpacityPopup, SetupOpacityPopup) {
 		int type = inputNode->getTag();
 		if (type == 3) { //target group ID
 			m_groupID = utils::numFromString<int>(str).unwrapOr(0);
-			updateTargetID();
+			//this function is inlined on some platforms and not in bindings yet
+			//updateTargetID();
+			updateTriggers(this, [this](EffectGameObject* object) {
+				object->setTargetID(m_groupID);
+			});
 			updateEditorLabel();
 		} else { //fade time
 			m_fadeTime = utils::numFromString<float>(str).unwrapOr(0);
@@ -1423,7 +1427,7 @@ class $modify(PrecisionTimeWarpPopup, SetupTimeWarpPopup) {
 		SetupTimeWarpPopup::sliderChanged(sender);
 
 		if (!precisionParams && !sliderInputs) return;
-		if (m_timeWarpLabel == nullptr || m_fields->timeWarpField == nullptr || m_fields->timeWarpField->getInputNode() == nullptr) return;
+		if (m_timeWarpLabel == nullptr || m_fields->timeWarpField == nullptr) return;
 
 		if (!sliderInputs) {
 			m_timeWarpLabel->setString(fmt::format("Opacity: {}", m_timeWarpMod).c_str());
@@ -1435,7 +1439,7 @@ class $modify(PrecisionTimeWarpPopup, SetupTimeWarpPopup) {
 
 	void updateTimeWarpLabel() {
 		if (!precisionParams && !sliderInputs) return SetupTimeWarpPopup::updateTimeWarpLabel();
-		if (m_timeWarpLabel == nullptr || m_fields->timeWarpField == nullptr || m_fields->timeWarpField->getInputNode() == nullptr) return;
+		if (m_timeWarpLabel == nullptr || m_fields->timeWarpField == nullptr) return;
 
 		if (!sliderInputs) {
 			m_timeWarpLabel->setString(fmt::format("Opacity: {}", m_timeWarpMod).c_str());
@@ -1463,14 +1467,21 @@ class $modify(PrecisionRandTriggerPopup, SetupRandTriggerPopup) {
 			case 3: { //target id 1
 				int value = utils::numFromString<int>(str).unwrapOr(0);
 				m_groupID1 = value;
-				updateTargetID();
+				//these also are inlined on some platforms
+				//updateTargetID();
+				updateTriggers(this, [this](EffectGameObject* object) {
+					object->setTargetID(m_groupID1);
+				});
 				updateEditorLabel();
 				break;
 			}
 			case 5: { //target id 2
 				int value = utils::numFromString<int>(str).unwrapOr(0);
 				m_groupID2 = value;
-				updateTargetID2();
+				//updateTargetID2();
+				updateTriggers(this, [this](EffectGameObject* object) {
+					object->setTargetID2(m_groupID2);
+				});
 				updateEditorLabel();
 				break;
 			}
@@ -1589,6 +1600,57 @@ class $modify(PrecisionHSVWidget, ConfigureHSVWidget) {
 #include <Geode/modify/HSVLiveOverlay.hpp>
 #include <utility>
 class $modify(PrecisionHSVOverlay, HSVLiveOverlay) {
+	//incredibly hacky workaround to make sure inputs get sent to the text inputs instead of the editor
+	class HSVTouchBlocker : public CCLayer {
+		ConfigureHSVWidget* m_widget = nullptr;
+
+		bool init(ConfigureHSVWidget* widget) {
+			if (!CCLayer::init()) return false;
+
+			m_widget = widget;
+			setTouchEnabled(true);
+			return true;
+		}
+
+	public:
+		void registerWithTouchDispatcher() override {
+			CCTouchDispatcher::get()->addTargetedDelegate(this, 0, true);
+		}
+		bool ccTouchBegan(CCTouch* pTouch, CCEvent* pEvent) override {
+			if (!m_widget) return false;
+
+			auto touchPos = pTouch->getLocation();
+			//log::info("touch at {} {}", touchPos.x, touchPos.y);
+			auto keys = m_widget->m_inputs->allKeys();
+			unsigned int count = m_widget->m_inputs->count();
+			for (unsigned int i = 0; i < count; i++) {
+				//log::info("{}", i);
+				if (auto input = typeinfo_cast<CCTextInputNode*>(
+					m_widget->m_inputs->objectForKey(((CCInteger*) keys->objectAtIndex(i))->getValue()))) {
+					auto pos = m_widget->convertToWorldSpace(input->getPosition());
+					auto size = m_widget->convertToWorldSpace(input->getPosition() + input->getContentSize()) - pos;
+					//log::info("check with {} {}, size {} {}", pos.x, pos.y, size.x, size.y);
+
+					if (abs(touchPos.x - pos.x) < size.x && abs(touchPos.y - pos.y) < size.y) {
+						input->onClickTrackNode(true);
+						input->updateCursorPosition(touchPos, {pos, size});
+						return true;
+					}
+				}
+			}
+			return false;
+		}
+		static HSVTouchBlocker* create(ConfigureHSVWidget* widget) {
+			// ReSharper disable once CppDFAMemoryLeak
+			auto ret = new HSVTouchBlocker();
+			if (ret->init(widget)) {
+				ret->autorelease();
+				return ret;
+			}
+			delete ret;
+			return nullptr;
+		}
+	};
 
 	static void onModify(auto& self) {
 		if (!self.setHookPriorityPost("HSVLiveOverlay::init", Priority::Late)) {
@@ -1596,9 +1658,14 @@ class $modify(PrecisionHSVOverlay, HSVLiveOverlay) {
 		}
 	}
 
-	bool init(GameObject* targetObject, CCArray* targetObjects) {
-		if (!HSVLiveOverlay::init(targetObject, targetObjects)) return false;
+	bool init(GameObject* targetObject, CCArray* targetObjects, ccColor3B p2, ccColor3B p3) {
+		if (!HSVLiveOverlay::init(targetObject, targetObjects, p2, p3)) return false;
 		if (!sliderInputs) return true;
+
+		if (auto newLayer = HSVTouchBlocker::create(m_widget)) {
+			newLayer->setID("hsv-touch-blocker"_spr);
+			addChild(newLayer);
+		}
 
 		auto keys = m_widget->m_inputs->allKeys();
 		unsigned int count = keys->count();
