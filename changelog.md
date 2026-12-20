@@ -1,3 +1,7 @@
+# 0.1.40
+- Updated the mod to Geometry Dash 2.2091 and Geode 6.1.0
+- Temporarily dropped macOS and iOS support due to missing bindings
+
 # 0.1.31
 - Fixed a bug where having enhanced precision in area triggers would cause negative values to increase by one-third upon editing them
 - Fixed a conflict with the Smart BPM Trigger mod where saving the level would cause a text object to appear at the beginning with a bunch of weird numbers
